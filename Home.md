@@ -25,7 +25,7 @@ The program interface and installer are translated into English and Russian. If 
 
 <sup>2</sup> Keyla allows you to prevent switching layouts using the system shortcut or the Language bar or anything else except keyla itself.
 
-[Change log](en_ChangeLog)
+[Change log](en_ChangeLog) (outdated)
 
 #### Help ####
 
