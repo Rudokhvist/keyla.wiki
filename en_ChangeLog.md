@@ -6,14 +6,14 @@
   * Now user can select which layouts to use when switching them cyclically
 
 (28.11.2008) **keyla 0.1.4**
-  * Now user can change layout using keyla while renaming a file on desktop (#1)
+  * Now user can change layout using keyla while renaming a file on desktop
 
 (23.11.2008) **keyla 0.1.3**
   * Internationalization support
   * English localization
 
 (02.11.2008) **keyla 0.1.2**
-  * Now it is possible to switch layout in the Command Prompt (#1)
+  * Now it is possible to switch layout in the Command Prompt
 
 (29.09.2008) **keyla 0.1.1**
   * Tray icon menu now contains an item to disable keyla
