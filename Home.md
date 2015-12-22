@@ -2,8 +2,8 @@
 
 This is a clone of original Keyla repostiory [here](https://code.google.com/p/keyla/).
 
-Keyla is a program that enables you to set keyboard shortcuts for switching keyboard layout. You may wish to have a look at  [the brief description and screenshots](http://code.google.com/p/keyla/wiki/en_Screenshots). There is also
-[a list of software that can be used instead of keyla](http://code.google.com/p/keyla/wiki/en_Alternatives).
+Keyla is a program that enables you to set keyboard shortcuts for switching keyboard layout. You may wish to have a look at  [the brief description and screenshots](en_Screenshots). There is also
+[a list of software that can be used instead of keyla](en_Alternatives).
 
 #### Supported Operating Systems ####
 
@@ -25,8 +25,8 @@ The program interface and installer are translated into English and Russian. If 
 
 <sup>2</sup> Keyla allows you to prevent switching layouts using the system shortcut or the Language bar or anything else except keyla itself.
 
-[Change log](!!!)
+[Change log](en_ChangeLog)
 
 #### Help ####
 
-If you'd like to participate in the development, look at [the developing tasks]().
+If you'd like to participate in the development, look at [the developing tasks](en_DevelopingTasks).
